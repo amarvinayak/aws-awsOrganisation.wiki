@@ -2,6 +2,22 @@ Welcome to the aws-awsOrganisation wiki!
 
 AWS Organizations is an account management service includes account management and consolidated billing capabilities that enable you to better meet the budgetary, security, and compliance needs of your business. As an administrator of an organization, you can create accounts in your organization and invite existing accounts to join the organization
 
+What does AWS Organisation Offers
+1) Centralised Management of All Accounts
+2) Consolidated Billing for All Member Accounts
+3) Hierarchical Grouping of Accounts that meet
+* > Budgetary 
+* > Security 
+* > Compliance Needs
+4) Policies to Centralised Control over the AWS services and API Actions that each account can access
+5) Policies to centralise tags across the resources in your organisation account
+6) Policeis around how aws AI and ML can collect and store data
+7) Integration and support for AWS Identity and Access Managment
+8) Integrate with other AWS Servicess
+9 Global Access
+10) Data Replication that is eventually consistent
+11) Free to use 
+
 AWS Organization is a product which allows large Organization to manage AWS accounts in a cost effective way.
 Without AWS Organization large organisations will have to have own pool of IAM users and seperate payment methods. 
 Take standard AWS account (The default Account when account created is referred to as standard AWS Account)
