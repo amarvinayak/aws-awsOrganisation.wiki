@@ -1,5 +1,7 @@
 Welcome to the aws-awsOrganisation wiki!
 
+AWS Organizations is an account management service includes account management and consolidated billing capabilities that enable you to better meet the budgetary, security, and compliance needs of your business. As an administrator of an organization, you can create accounts in your organization and invite existing accounts to join the organization
+
 AWS Organization is a product which allows large Organization to manage AWS accounts in a cost effective way.
 Without AWS Organization large organisations will have to have own pool of IAM users and seperate payment methods. 
 Take standard AWS account (The default Account when account created is referred to as standard AWS Account)
